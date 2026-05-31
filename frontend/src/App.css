@@ -1,0 +1,28 @@
+.app-shell {
+  min-height: 100vh;
+  background: #f5f7fb;
+}
+
+main {
+  padding-bottom: 40px;
+}
+
+.deck-card button, .subscription-card button, .card-form button, .deck-form button {
+  border: none;
+  border-radius: 10px;
+  padding: 10px 14px;
+  background: #2d7ef7;
+  color: white;
+}
+
+button.button-small {
+  background: #475569;
+}
+
+.deck-actions button {
+  min-width: 88px;
+}
+
+.panel h3 {
+  margin-top: 0;
+}
